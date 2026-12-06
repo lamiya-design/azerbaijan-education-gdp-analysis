@@ -1,0 +1,26 @@
+{
+  "dataset": "Azerbaijan primary education and GDP per capita, 2001–2020",
+  "country_code": "AZE",
+  "source": "World Development Indicators, supplied September 2022 snapshot",
+  "columns": [
+    {
+      "name": "Year",
+      "data_type": "integer",
+      "meaning": "Calendar year, 2001–2020 inclusive"
+    },
+    {
+      "name": "Primary Enrollment",
+      "data_type": "integer",
+      "meaning": "Total pupils enrolled in primary education; not an enrollment rate",
+      "indicator_code": "SE.PRM.ENRL",
+      "unit": "pupils"
+    },
+    {
+      "name": "GDP",
+      "data_type": "number",
+      "meaning": "GDP per capita in constant 2015 US dollars, rounded to two decimals",
+      "indicator_code": "NY.GDP.PCAP.KD",
+      "unit": "constant 2015 US dollars per person"
+    }
+  ]
+}
